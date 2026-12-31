@@ -16,8 +16,8 @@
 
 ## Not verified
 
-- Run on macOS (Apple M1 Pro) only. Linux is what the CI workflow uses, but the
-  workflows have not been run yet. Windows was not tried.
+- The measurements were made on macOS (Apple M1 Pro) only. The tests also run on
+  Linux, on GitHub. Windows was not tried.
 - The demo was checked in headless Google Chrome at 1440 px and 390 px (touch
   emulated). It was not tried on a real phone, in Firefox or in Safari.
 - Screen reader use was not tested.
