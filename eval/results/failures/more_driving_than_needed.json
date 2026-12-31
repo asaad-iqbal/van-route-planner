@@ -1,0 +1,108 @@
+{
+ "town": {
+  "seed": 7
+ },
+ "boarding": {
+  "base": 60,
+  "extra_person": 30,
+  "wheelchair": 120
+ },
+ "vans": [
+  {
+   "id": "v1",
+   "name": "Van 1",
+   "start": "Depot",
+   "seats": 4,
+   "wheelchair_places": 1,
+   "shift": [
+    "6:45",
+    "10:00"
+   ]
+  },
+  {
+   "id": "v2",
+   "name": "Van 2",
+   "start": "Depot",
+   "seats": 6,
+   "wheelchair_places": 0,
+   "shift": [
+    "6:45",
+    "10:00"
+   ]
+  }
+ ],
+ "riders": [
+  {
+   "id": "r1",
+   "name": "Rider 1",
+   "from": 68,
+   "to": 51,
+   "earliest": "7:05",
+   "latest": "7:20",
+   "arrive_by": "7:32",
+   "party": 2,
+   "wheelchair": false,
+   "max_ride_min": 16
+  },
+  {
+   "id": "r2",
+   "name": "Rider 2",
+   "from": "College",
+   "to": 42,
+   "earliest": "7:15",
+   "latest": "7:35",
+   "arrive_by": "7:51",
+   "party": 2,
+   "wheelchair": false,
+   "max_ride_min": 21
+  },
+  {
+   "id": "r3",
+   "name": "Rider 3",
+   "from": "Clinic",
+   "to": 51,
+   "earliest": "8:00",
+   "latest": "8:20",
+   "arrive_by": "8:29",
+   "party": 1,
+   "wheelchair": false,
+   "max_ride_min": 10
+  },
+  {
+   "id": "r4",
+   "name": "Rider 4",
+   "from": 7,
+   "to": 24,
+   "earliest": "7:45",
+   "latest": "8:00",
+   "arrive_by": "8:22",
+   "party": 2,
+   "wheelchair": true,
+   "max_ride_min": 16
+  },
+  {
+   "id": "r5",
+   "name": "Rider 5",
+   "from": 78,
+   "to": 6,
+   "earliest": "8:55",
+   "latest": "9:10",
+   "arrive_by": "9:36",
+   "party": 1,
+   "wheelchair": false,
+   "max_ride_min": 22
+  },
+  {
+   "id": "r6",
+   "name": "Rider 6",
+   "from": 14,
+   "to": 75,
+   "earliest": "8:35",
+   "latest": "8:50",
+   "arrive_by": "9:14",
+   "party": 3,
+   "wheelchair": false,
+   "max_ride_min": 19
+  }
+ ]
+}

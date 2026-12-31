@@ -1,0 +1,195 @@
+{
+ "machine": "Apple M1 Pro, Darwin arm64, Python 3.12.13",
+ "gap": {
+  "cases": 300,
+  "methods": {
+   "this planner": {
+    "serves_as_many": 300,
+    "is_a_best_plan": 294,
+    "mean_extra_driving_percent": 0.06,
+    "worst_extra_driving_percent": 8.3
+   },
+   "first come, best place": {
+    "serves_as_many": 273,
+    "is_a_best_plan": 74,
+    "mean_extra_driving_percent": 6.84,
+    "worst_extra_driving_percent": 41.1
+   },
+   "first come, added at the end": {
+    "serves_as_many": 27,
+    "is_a_best_plan": 0,
+    "mean_extra_driving_percent": 17.68,
+    "worst_extra_driving_percent": 46.4
+   }
+  },
+  "worst": [
+   0.08341530592169978,
+   138,
+   6,
+   2,
+   5507,
+   5083
+  ]
+ },
+ "larger": [
+  {
+   "riders": 12,
+   "vans": 3,
+   "methods": {
+    "this planner": {
+     "served_percent": 100.0,
+     "driving_minutes_per_served_rider": 12.1
+    },
+    "first come, best place": {
+     "served_percent": 95.8,
+     "driving_minutes_per_served_rider": 13.2
+    },
+    "first come, added at the end": {
+     "served_percent": 63.3,
+     "driving_minutes_per_served_rider": 16.3
+    }
+   },
+   "seconds_median": 0.08,
+   "seconds_worst": 0.12,
+   "stopped_by_time_limit": 0
+  },
+  {
+   "riders": 25,
+   "vans": 4,
+   "methods": {
+    "this planner": {
+     "served_percent": 99.6,
+     "driving_minutes_per_served_rider": 10.6
+    },
+    "first come, best place": {
+     "served_percent": 94.0,
+     "driving_minutes_per_served_rider": 12.4
+    },
+    "first come, added at the end": {
+     "served_percent": 52.4,
+     "driving_minutes_per_served_rider": 15.2
+    }
+   },
+   "seconds_median": 0.73,
+   "seconds_worst": 0.98,
+   "stopped_by_time_limit": 0
+  },
+  {
+   "riders": 50,
+   "vans": 7,
+   "methods": {
+    "this planner": {
+     "served_percent": 100.0,
+     "driving_minutes_per_served_rider": 9.2
+    },
+    "first come, best place": {
+     "served_percent": 95.2,
+     "driving_minutes_per_served_rider": 11.4
+    },
+    "first come, added at the end": {
+     "served_percent": 53.8,
+     "driving_minutes_per_served_rider": 14.9
+    }
+   },
+   "seconds_median": 6.6,
+   "seconds_worst": 7.64,
+   "stopped_by_time_limit": 0
+  }
+ ],
+ "reasons": {
+  "riders_left_out": 55,
+  "search_missed_a_way_to_fit": 1,
+  "suggestions": 109,
+  "suggestions_accepted_by_checker": 109,
+  "suggestions_compared": 109,
+  "suggestions_that_were_smallest": 100,
+  "first_suggestions_compared": 54,
+  "first_suggestions_that_were_smallest": 49,
+  "too_large": [
+   [
+    26,
+    7,
+    1,
+    "r4",
+    "Rider 4 would fit if ready 22 minutes earlier.",
+    22,
+    1
+   ],
+   [
+    26,
+    7,
+    1,
+    "r4",
+    "Rider 4 would fit with a ride up to 17 minutes longer.",
+    17,
+    1
+   ],
+   [
+    32,
+    7,
+    1,
+    "r4",
+    "Rider 4 would fit with a pickup up to 37 minutes later.",
+    37,
+    27
+   ],
+   [
+    27,
+    7,
+    1,
+    "r2",
+    "Rider 2 would fit if ready 15 minutes earlier.",
+    15,
+    7
+   ],
+   [
+    26,
+    7,
+    1,
+    "r4",
+    "Rider 4 would fit with a pickup up to 4 minutes later.",
+    4,
+    1
+   ]
+  ],
+  "missed_example": [
+   26,
+   7,
+   1,
+   "Rider 4 does not fit: taking Rider 4 would make Rider 5 late in Van 1."
+  ]
+ },
+ "times": [
+  {
+   "riders": 12,
+   "vans": 3,
+   "explained": 5,
+   "seconds_median": 0.25,
+   "seconds_worst": 0.35,
+   "certainty": {
+    "all plans checked": 5
+   }
+  },
+  {
+   "riders": 25,
+   "vans": 3,
+   "explained": 5,
+   "seconds_median": 1.47,
+   "seconds_worst": 2.31,
+   "certainty": {
+    "not found": 4,
+    "proved": 1
+   }
+  },
+  {
+   "riders": 50,
+   "vans": 5,
+   "explained": 5,
+   "seconds_median": 7.17,
+   "seconds_worst": 10.9,
+   "certainty": {
+    "not found": 5
+   }
+  }
+ ]
+}

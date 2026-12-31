@@ -1,0 +1,22 @@
+{
+ "town": {"seed": 7},
+ "vans": [
+  {"id": "blue", "name": "Blue", "seats": 4, "wheelchair_places": 1, "start": "Depot", "shift": ["07:00", "09:15"]},
+  {"id": "green", "name": "Green", "seats": 4, "wheelchair_places": 0, "start": "Depot", "shift": ["07:00", "09:15"]},
+  {"id": "amber", "name": "Amber", "seats": 4, "wheelchair_places": 0, "start": "Farm", "shift": ["07:00", "09:15"]}
+ ],
+ "riders": [
+  {"id": "ada", "name": "Ada", "from": "Station", "to": "College", "earliest": "7:10", "latest": "7:25", "arrive_by": "7:45", "party": 1, "wheelchair": false, "max_ride_min": 20},
+  {"id": "finn", "name": "Finn", "from": "Market", "to": "School", "earliest": "7:45", "latest": "7:55", "arrive_by": "8:05", "party": 3, "wheelchair": false, "max_ride_min": 25},
+  {"id": "cleo", "name": "Cleo", "from": "Pool", "to": "School", "earliest": "7:40", "latest": "7:55", "arrive_by": "8:10", "party": 3, "wheelchair": false, "max_ride_min": 25},
+  {"id": "kofi", "name": "Kofi", "from": "Museum", "to": "School", "earliest": "7:45", "latest": "7:55", "arrive_by": "8:05", "party": 3, "wheelchair": false, "max_ride_min": 25},
+  {"id": "lena", "name": "Lena", "from": "Park", "to": "School", "earliest": "7:45", "latest": "7:55", "arrive_by": "8:10", "party": 2, "wheelchair": false, "max_ride_min": 25},
+  {"id": "omar", "name": "Omar", "from": "Library", "to": "Clinic", "earliest": "8:20", "latest": "8:25", "arrive_by": "8:40", "party": 1, "wheelchair": true, "max_ride_min": 20},
+  {"id": "dev", "name": "Dev", "from": "Pool", "to": "Station", "earliest": "7:50", "latest": "8:10", "arrive_by": "8:30", "party": 1, "wheelchair": false, "max_ride_min": 20},
+  {"id": "esra", "name": "Esra", "from": "Clinic", "to": "Market", "earliest": "8:35", "latest": "8:50", "arrive_by": "9:05", "party": 1, "wheelchair": false, "max_ride_min": 20},
+  {"id": "hana", "name": "Hana", "from": "College", "to": "Park", "earliest": "8:30", "latest": "8:45", "arrive_by": "9:10", "party": 1, "wheelchair": false, "max_ride_min": 20},
+  {"id": "ivo", "name": "Ivo", "from": "Farm", "to": "Station", "earliest": "7:10", "latest": "7:25", "arrive_by": "7:45", "party": 2, "wheelchair": false, "max_ride_min": 20},
+  {"id": "june", "name": "June", "from": "Museum", "to": "Library", "earliest": "8:35", "latest": "8:50", "arrive_by": "9:05", "party": 1, "wheelchair": false, "max_ride_min": 20},
+  {"id": "mina", "name": "Mina", "from": "Mill", "to": "Clinic", "earliest": "8:25", "latest": "8:30", "arrive_by": "8:45", "party": 1, "wheelchair": true, "max_ride_min": 20}
+ ]
+}
