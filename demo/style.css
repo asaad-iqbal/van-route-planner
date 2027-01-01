@@ -136,3 +136,6 @@ footer { padding-block: 32px 28px; color: var(--muted); font-size: 0.9375rem; }
   h1, .advice { transition: opacity 160ms ease; }
   button { transition: background-color 150ms ease; }
 }
+
+footer p + p { margin-top: 0.5rem; }
+footer a { display: inline-block; padding-block: 0.3rem; }
